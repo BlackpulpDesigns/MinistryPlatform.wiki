@@ -33,7 +33,7 @@ $fields = [
 $record = $this->mp->makeTable($table, $primary_key)->makeRecord($fields);
 ```
 
-Note that both methods result in the same resulting Record object.
+Note that both methods result in the same resulting Record object. There's not much reason to use the latter method at this point. However, it could be extended to include Page_ID and other useful table-level information.
 
 ### Saving Records
 
