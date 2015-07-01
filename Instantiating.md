@@ -1,3 +1,9 @@
+## Laravel 5.x
+
+_This assumes you followed the install instructions in the readme and have added the Service Provider to your config/app.php file and ran vendor:publish to generate the mp.php config file._
+
+
+
 ## Framework-Agnostic
 
 Within your class method or function, pass your MP credentials as arguments into a new MP instance.
@@ -17,3 +23,5 @@ $mp = new MinistryPlatform($wsdl, $guid, $password, $server_name, $user_id = 0);
 
 ?>
 ```
+
+Now you have an MP instance and you can do fun things like `$mp->authenticate($user, $pass)`!
