@@ -31,7 +31,9 @@ Return the Raw XML data (so you can manually access $raw->NewDataSet->Table... t
 ### Get the number of tables returned
 `$result->getTableCount();`
 
-### Access array representations of all tables returned in the dataset (so you never have to deal with iterating over `$raw->NewDataSet->Table` ever again!
+### Get all tables
+
+Access array representations of all tables returned in the dataset (so you never have to deal with iterating over `$raw->NewDataSet->Table` ever again!
 
 `$result->getTables();`
 
