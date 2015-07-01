@@ -28,9 +28,23 @@ Once you have the StoredProcedureResult object ($result in the above example), y
 Return the Raw XML data (so you can manually access $raw->NewDataSet->Table... though you really would never want to do that)
 `$result->getRaw();`
 
-Access array representations of all tables returned in the dataset (so you never have to deal with iterating over `$raw->NewDataSet->Table` ever again!
+### Get the number of tables returned
+`$result->getTableCount();`
+
+### Access array representations of all tables returned in the dataset (so you never have to deal with iterating over `$raw->NewDataSet->Table` ever again!
 
 `$result->getTables();`
 
-Access the array representation of a specific table in the dataset
+### Access the array representation of a specific table in the dataset
 `$result->getTable(0);`
+
+### Access a key/value pair from a specific table in the dataset
+
+When a stored procedure table returns an array of arrays, sometimes you just need the first two fields of data as a key => value pair.
+
+For example, an array that contains a Prefix_ID and Prefix_Name would ideally provide an a value of $prefixes[Prefix_ID] => Prefix_Name. This is precisely what this method will do. Please note that it will ignore and discard any additional fields that may be in the array.
+
+```php
+$table_array_key = 0;
+$result-> getTableKeyValuePair($table_array_key);
+```
