@@ -37,9 +37,7 @@ Note that both methods result in the same resulting Record object. There's not m
 
 ### Saving Records
 
-Saving is as simple as calling the save method. A new record will be created if the Record's $primary_key value is not an array key in the $record->fields array. Otherwise, the Primary Key will be provided and the record will be updated instead.
-
-`$record->save()`
+Saving is as simple as calling the save method: `$record->save()`. A new record will be created if the Record's $primary_key value is not an array key in the $record->fields array. If the Primary Key is in the fields array, the record will be updated.
 
 *Please Note:* When a record is initially created, the Primary Key value is automatically appended to the list of fields for that record. Doing this ensures that if `$record->save()` is called a second time you will not accidentally create another new record. If you must create a second record, create a new instance of the Record object.
 
