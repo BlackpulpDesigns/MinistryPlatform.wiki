@@ -1,3 +1,7 @@
+## General Notes
+
+Throughout this and other pages, `$this->mp` will be referenced. It assumes that, per the [instantiating page](https://github.com/BlackpulpDesigns/MinistryPlatform/wiki/Instantiating) you have assigned an instance of the core MinistryPlatform object to a local class property.
+
 ## Attaching Files
 
 There are a few quirks when sending a file over the SOAP API with PHP. We tried to minimize the issues here. We'll also be looking to simplify the arguments required in the future where we can.
