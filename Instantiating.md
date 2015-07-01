@@ -2,7 +2,23 @@
 
 _This assumes you followed the install instructions in the readme and have added the Service Provider to your config/app.php file and ran vendor:publish to generate the mp.php config file._
 
+Within a Controller, simply inject the MinistryPlatform object into your constructor like so.
 
+```php
+
+use Blackpulp\MinistryPlatform\MinistryPlatform;
+
+class MyController extends Controller {
+
+  protected $mp;
+
+  public function __construct(MinistryPlatform $mp) {
+    $this->mp = $mp;
+  }
+
+```
+
+The Service Provider will use the credentials you stored in your .env file (or the config file) behind the scenes.
 
 ## Framework-Agnostic
 
