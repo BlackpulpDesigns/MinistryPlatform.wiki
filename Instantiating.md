@@ -1,4 +1,4 @@
-# No Frameworks
+## Framework-Agnostic
 
 Within your class method or function, pass your MP credentials as arguments into a new MP instance.
 
