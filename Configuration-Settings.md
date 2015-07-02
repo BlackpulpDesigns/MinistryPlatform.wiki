@@ -36,4 +36,4 @@ If you have a custom stored procedure for retrieving configuration settings [lik
 
 `$config->setStoredProcedure('api_blackpulp_GetConfigurationSettings');`
 
-_If you happen to install and use the Stored Procedure we wrote, the COMMON config keys will always be retrieved in addition to whatever application code you specify. The two data sets will be merged, so if you have created an Application-specific override of a certain value you'll only get one instance of that key. "COMMON" will be the one that is left off.
+_If you happen to install and use the Stored Procedure we wrote, the COMMON config keys will always be retrieved in addition to whatever application code you specify. The two data sets will be merged, so if you have created an Application-specific override of a certain value you'll only get one instance of that key. "COMMON" will be the one that is left off._
